@@ -2,7 +2,7 @@
 
 <img src="assets/profile-banner.svg" width="100%" alt="Soroush Karahrodi, Geospatial Research Developer. Inteligencia espacial, observación de la Tierra y sistemas de evidencia reproducibles.">
 
-<p><a href="mailto:soroush.karahrodi79@gmail.com?subject=Contacto%20desde%20tu%20perfil%20de%20GitHub">Email</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0003-8495-4601">ORCID</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/soroush-karahrodi-8672247a/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Soroush-Karahrodi">ResearchGate</a> &nbsp;·&nbsp; <a href="https://github.com/soroushkarahrodi79-oss?tab=repositories">Repositorios</a></p>
+<p><a href="mailto:soroush.karahrodi79@gmail.com?subject=Contacto%20desde%20tu%20perfil%20de%20GitHub">Email</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0003-8495-4601">ORCID</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/soroush-karahrodi-8672247a/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Soroush-Karahrodi">ResearchGate</a> &nbsp;·&nbsp; <a href="https://huggingface.co/soroushkararodi">Hugging Face</a> &nbsp;·&nbsp; <a href="https://github.com/soroushkarahrodi79-oss?tab=repositories">Repositorios</a></p>
 
 <p><sub>Madrid, España &nbsp;·&nbsp; Máster Universitario en Planificación y Gestión de Destinos Turísticos (en curso), Universidad Complutense de Madrid</sub></p>
 
@@ -36,7 +36,7 @@ Mi formación es en turismo y planificación territorial. Los proyectos siguient
 | Proyecto | Fase | Abrir |
 | --- | --- | --- |
 | **Madrid Urban Evidence Lens** | Software de investigación publicado · v0.1.0 | [En vivo](https://soroushkarahrodi79-oss.github.io/madrid-tourism-intelligence-lens/) · [Repositorio](https://github.com/soroushkarahrodi79-oss/madrid-tourism-intelligence-lens) |
-| **SK Spatial Intelligence Lab** | Laboratorio de software y evaluaciones exploratorias · MCP local | [Escaparate público](https://huggingface.co/spaces/soroushkararodi/sk-spatial-intelligence-lab) · [Repositorio](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab) |
+| **SK Spatial Intelligence Lab** | Laboratorio de software y evaluaciones exploratorias · MCP local | [Perfil de Hugging Face](https://huggingface.co/soroushkararodi) · [Repositorio](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab) |
 | **GeoImpact CI** | Versión estable · v1.2.0 | [Release](https://github.com/soroushkarahrodi79-oss/geoimpact-ci/releases/tag/v1.2.0) · [Repositorio](https://github.com/soroushkarahrodi79-oss/geoimpact-ci) |
 | **HATI-Madrid** | Piloto acotado · archivado (DOI) | [Zenodo](https://doi.org/10.5281/zenodo.22707470) · [Repositorio](https://github.com/soroushkarahrodi79-oss/heat-adaptive-tourism-madrid) |
 | **SNTO** | Prototipo de investigación · v2.0.0 · desplegado | [En vivo](https://snto-observatory.happyground-be027676.swedencentral.azurecontainerapps.io/) · [Repositorio](https://github.com/soroushkarahrodi79-oss/snto-smart-tourism-observatory) |
@@ -58,11 +58,11 @@ Un espacio de trabajo cartográfico en el navegador para comparar dos lugares, o
 
 *¿Cómo separar evidencia geoespacial verificable de interpretaciones generadas por modelos?*
 
-Integra un **Madrid Evidence MCP** local, de solo lectura, conectado con registros deterministas de Madrid Urban Evidence Lens; una interfaz local de investigación (*Spatial Investigation Studio*); un escaparate estático en Hugging Face; y protocolos experimentales para evaluar las afirmaciones de agentes. El escaparate no aloja el MCP ni un modelo de lenguaje.
+Integra un **Madrid Evidence MCP** local, de solo lectura, conectado con registros deterministas de Madrid Urban Evidence Lens; una interfaz local de investigación (*Spatial Investigation Studio*); y protocolos experimentales para evaluar las afirmaciones de agentes. El perfil de Hugging Face enlazado arriba contiene un espacio público de SNTO, separado de este laboratorio; no aloja el MCP ni un modelo de lenguaje.
 
 **Estado:** prototipos de ingeniería y estudios exploratorios, no validación científica independiente. La [Stage 2 de Madrid Evidence MCP](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab/blob/main/mcp/madrid-evidence/eval/results-stage2/informe-stage2.es.md) (PR #17 fusionada) registró **0/12 errores críticos observados** y **1/12 afirmaciones locales no respaldadas**, con veredicto **MODIFY provisional**. Estudio de brazo único y 6 casos adversariales repetidos dos veces; adjudicación ciega por modelo de lenguaje, no por un evaluador humano independiente. No demuestra que el MCP sea seguro ni superior a otra versión.
 
-[Repositorio](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab) · [Evaluaciones](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab/tree/main/mcp/madrid-evidence/eval) · [Escaparate en Hugging Face](https://huggingface.co/spaces/soroushkararodi/sk-spatial-intelligence-lab)
+[Repositorio](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab) · [Evaluaciones](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab/tree/main/mcp/madrid-evidence/eval) · [Perfil de Hugging Face](https://huggingface.co/soroushkararodi)
 
 ### [GeoImpact CI](https://github.com/soroushkarahrodi79-oss/geoimpact-ci)
 
