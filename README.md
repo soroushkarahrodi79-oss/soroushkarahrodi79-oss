@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/soroush-karahrodi-8672247a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://orcid.org/0009-0003-8495-4601"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 <a href="https://www.researchgate.net/profile/Soroush-Karahrodi"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
-<a href="https://huggingface.co/spaces/soroushkararodi/sk-spatial-intelligence-lab"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+<a href="https://huggingface.co/soroushkararodi"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
 <a href="mailto:soroush.karahrodi79@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 [Español — detailed research profile](README.es.md)
@@ -25,7 +25,7 @@ I build **reproducible geospatial research software** that turns official record
 | Project | Focus | Explore |
 | --- | --- | --- |
 | **Madrid Urban Evidence Lens** | Interactive mapping of official Madrid data, with provenance and limits on interpretation. | [Live map](https://soroushkarahrodi79-oss.github.io/madrid-tourism-intelligence-lens/) · [Code](https://github.com/soroushkarahrodi79-oss/madrid-tourism-intelligence-lens) |
-| **SK Spatial Intelligence Lab** | Read-only Madrid Evidence MCP, local investigation interface and reproducible, exploratory agent evaluations. | [Public showcase](https://huggingface.co/spaces/soroushkararodi/sk-spatial-intelligence-lab) · [Code](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab) |
+| **SK Spatial Intelligence Lab** | Read-only Madrid Evidence MCP, local investigation interface and reproducible, exploratory agent evaluations. | [Hugging Face profile](https://huggingface.co/soroushkararodi) · [Code](https://github.com/soroushkarahrodi79-oss/sk-spatial-intelligence-lab) |
 | **HATI-Madrid** | Bounded heat-adaptive tourism research pilot comparing operational and model-based thermal screening. | [Zenodo DOI](https://doi.org/10.5281/zenodo.22707470) · [Code](https://github.com/soroushkarahrodi79-oss/heat-adaptive-tourism-madrid) |
 | **SNTO** | Sentinel-2-based nature-tourism monitoring prototype for Sierra de Guadarrama. | [Research record](https://doi.org/10.5281/zenodo.20818269) · [Code](https://github.com/soroushkarahrodi79-oss/snto-smart-tourism-observatory) |
 | **GeoImpact CI** | Released deterministic spatial regression checks for geometry changes (v1.2.0). | [Release](https://github.com/soroushkarahrodi79-oss/geoimpact-ci/releases/tag/v1.2.0) · [Code](https://github.com/soroushkarahrodi79-oss/geoimpact-ci) |
